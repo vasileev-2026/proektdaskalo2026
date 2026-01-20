@@ -1,0 +1,106 @@
+body {
+    background-color: #e0e0e0; /* Сив фон */
+    font-family: Arial, sans-serif; /* Стандартен шрифт */
+    margin: 0;
+    padding: 0;
+}
+ 
+/* Основен контейнер - държи сайта в средата, стара школа */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: white;
+    border: 2px solid #333;
+    padding: 20px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.2);
+}
+ 
+header {
+    background-color: #004080; /* Тъмно синьо */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #002244;
+}
+ 
+/* Меню с бутони */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    background-color: #333;
+    margin: 0;
+}
+ 
+nav ul li {
+    display: inline-block;
+}
+ 
+nav ul li a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+ 
+nav ul li a:hover {
+    background-color: #555; /* Променя цвета при посочване */
+}
+ 
+/* Съдържание */
+main {
+    padding: 20px;
+    min-height: 400px;
+}
+ 
+h2 {
+    color: #004080;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+ 
+/* "Снимките" - цветни кутии */
+.photo-box {
+    width: 200px;
+    height: 150px;
+    background-color: #ccc;
+    border: 2px solid #000;
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+    line-height: 150px;
+    color: #555;
+    font-style: italic;
+}
+ 
+/* Форма за контакти */
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #999;
+}
+ 
+button {
+    padding: 10px 20px;
+    background-color: #004080;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+ 
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #ddd;
+    border-top: 1px solid #999;
+    font-size: 12px;
+}
+ 
+/* АДАПТИВНОСТ (За 10-те точки) */
+@media (max-width: 600px) {
+    .container { width: 95%; }
+    nav ul li { display: block; border-bottom: 1px solid #444; }
+    .photo-box { width: 100%; }
+}
